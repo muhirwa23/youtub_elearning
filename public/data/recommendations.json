@@ -1,0 +1,23 @@
+
+[
+  {
+    "title": "What is DevOps? In Simple English!",
+    "url": "https://www.youtube.com/watch?v=0yWAtQz0gaA",
+    "category": "DevOps"
+  },
+  {
+    "title": "A Day in the Life of a Cybersecurity Analyst",
+    "url": "https://www.youtube.com/watch?v=mSOuz5q4pI8",
+    "category": "Cybersecurity"
+  },
+  {
+    "title": "Learn UI/UX Design - Figma for Beginners",
+    "url": "https://www.youtube.com/watch?v=c9H3w_dJ5r4",
+    "category": "UI/UX Design"
+  },
+  {
+    "title": "React JS Crash Course",
+    "url": "https://www.youtube.com/watch?v=w7ejDZ8o_s8",
+    "category": "Frontend Development"
+  }
+]
